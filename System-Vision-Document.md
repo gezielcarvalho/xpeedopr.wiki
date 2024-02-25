@@ -1,4 +1,4 @@
-# System Vision Document: XpeedOPR - IT Helpdesk Ticket Management System
+# System Vision Document
 
 ## 1. Problem Description
 
