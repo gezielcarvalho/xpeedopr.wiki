@@ -1,14 +1,12 @@
-# System Vision Document
-
-## 1. Problem Description
+# 1. Problem Description
 
 XpeedOPR addresses the challenge of efficiently managing helpdesk tickets for IT services in small to medium-sized companies. Without a centralized system, companies often struggle to track and resolve hardware and software issues reported by customers in a timely manner. This results in communication bottlenecks, delayed resolutions, and reduced customer satisfaction.
 
-## 2. Justification
+# 2. Justification
 
 The implementation of XpeedOPR is justified by the need for a comprehensive solution that streamlines the helpdesk ticket management process. By providing customers, technicians, and managers with a centralized platform for ticket tracking and resolution, XpeedOPR aims to improve operational efficiency, enhance communication, and elevate customer satisfaction levels.
 
-## 3. System Capabilities
+# 3. System Capabilities
 
 XpeedOPR offers the following key capabilities:
 
@@ -17,7 +15,7 @@ XpeedOPR offers the following key capabilities:
 - Manager Analytics: Managers can monitor overall performance metrics, analyze trends, and make data-driven decisions to optimize resource allocation.
 - Customer Feedback: Upon resolution of a ticket, customers can provide feedback and ratings, facilitating continuous improvement.
 
-## 4. Business Benefits
+# 4. Business Benefits
 
 The implementation of XpeedOPR brings several business benefits:
 
