@@ -15,8 +15,9 @@
 * title: str
 * description: str
 * status: str (open, in progress, resolved)
-* created_at: datetime
-* resolved_at: datetime (nullable)
+* created: datetime
+* updated: datetime
+* closed: datetime (nullable)
 * customer_id: int (foreign key to User)
 * technician_id: int (foreign key to User)
 ## Methods:
