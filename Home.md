@@ -17,7 +17,10 @@ This project was initially written in PHP/MySQL at the request of the maintenanc
 
 ## Technologies Used
 
-- **Backend:**
+- **Backend:** .NET
+- **Frontend:** Angular
+- **Database:** SQL Server
+- **Deployment:** Docker
 
 ## Development Process.
 
