@@ -6,9 +6,14 @@ XpeedOPR is a comprehensive software solution designed to manage helpdesk ticket
 
 This project was initially written in PHP/MySQL at the request of the maintenance department of the air traffic control unit where I used to work, around 2004. Due to the facility's recent upgrade, it was necessary to manage the large volume of helpdesk queries. This solution was created to improve the efficiency and transparency of the services they deliver.
 
-## Features
+## Key Features
 
-- **Dashboard:**
+- **Ticket Management:** Customers can easily open tickets for hardware and software issues, providing detailed descriptions and tracking their progress until resolution.
+- **Technician Dashboard:** Technicians have access to a dedicated dashboard where they can view and prioritize incoming tickets, assign them to specific technicians, and update ticket status as they work on resolutions.
+
+- **Manager Analytics:** Managers can monitor overall statistics and performance metrics, including ticket resolution times, customer satisfaction ratings, and technician workload, enabling informed decision-making and resource allocation.
+
+- **Customer Feedback:** Upon resolution of a ticket, customers have the opportunity to rate the service provided, providing valuable feedback for continuous improvement.
 
 ## Technologies Used
 
