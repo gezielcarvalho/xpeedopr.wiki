@@ -25,10 +25,3 @@ This project was initially written in PHP/MySQL at the request of the maintenanc
 ## Development Process.
 
 XPeedoOPR development will be divided into several iterations. The core components will be built first, followed by the inclusion of new components.  Each iteration will include all six basic SDLC processes. At the end of each iteration, a functional component of the system will be completed and tested.
-
-## Usage
-
-- Customers can register and log in to the XpeedOPR system to open new tickets and track the status of existing tickets.
-- Technicians can log in to the system to view and manage incoming tickets, update ticket status, and communicate with customers.
-- Managers can access analytics and reports to monitor overall performance and make data-driven decisions.
-- Upon resolution of a ticket, customers can provide feedback and ratings for the service received.
