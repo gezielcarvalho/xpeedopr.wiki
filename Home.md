@@ -28,4 +28,7 @@ XPeedoOPR development will be divided into several iterations. The core componen
 
 ## Usage
 
-- Access
+- Customers can register and log in to the XpeedOPR system to open new tickets and track the status of existing tickets.
+- Technicians can log in to the system to view and manage incoming tickets, update ticket status, and communicate with customers.
+- Managers can access analytics and reports to monitor overall performance and make data-driven decisions.
+- Upon resolution of a ticket, customers can provide feedback and ratings for the service received.
