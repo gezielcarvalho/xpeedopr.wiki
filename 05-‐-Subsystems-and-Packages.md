@@ -1,16 +1,16 @@
 To organize the system into subsystems and packages for better development experience, we can follow a modular approach that promotes separation of concerns, reusability, and maintainability:
 
-### Subsystems:
+## Subsystems:
 
-#### Authentication and Authorization
+### Authentication and Authorization
 - Responsible for user authentication, authorization, and role-based access control.
 - Ensures data privacy and integrity by managing user credentials and permissions.
 - Package: `Authentication`
 
-#### Inventory 
+### Inventory 
 - Real-time Inventory information including warehouse balances, unsold positions, current production and inventory movement details.
 
-#### Procurement
+### Procurement
 - Access hog related functions including scheduling, receiving, settling, payments, and reporting.
 - Modules:
     1. Scheduling
@@ -22,7 +22,7 @@ To organize the system into subsystems and packages for better development exper
     7. Admin
 
 
-### Packages:
+## Packages:
 
 - **Core Package**:
   - Contains shared functionality and utilities used across multiple subsystems.
